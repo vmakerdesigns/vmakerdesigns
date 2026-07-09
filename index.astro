@@ -1,0 +1,17 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import CTA from '../components/CTA.astro';
+import { projects, services } from '../data/projects';
+---
+<MainLayout>
+<Navbar />
+<main>
+<section class="hero"><div class="container split"><div><span class="eyebrow">Custom 3D Printing</span><h1>Bring your ideas to life.</h1><p>High-quality 3D printed products, custom designs and practical prototypes made with care by VMakerDesigns.</p><div class="btns"><a class="btn primary" href="/contact">Start a custom order</a><a class="btn" href="/products">View projects</a></div></div><div class="hero-card"><img src="/images/hero-printer.svg" alt="3D printer illustration" /></div></div></section>
+<section class="section alt"><div class="container"><span class="eyebrow">Our expertise</span><h2>Designed, printed and finished with purpose.</h2><div class="cardgrid">{services.map((s,i)=><article class="service-card"><div class="num">0{i+1}</div><h3>{s.title}</h3><p>{s.text}</p></article>)}</div></div></section>
+<section class="section"><div class="container"><span class="eyebrow">Featured projects</span><h2>Recent 3D printing work.</h2><div class="gallery">{projects.map((p)=><article class="project"><img src={p.image} alt={p.title}/><div class="content"><div class="tag">{p.category}</div><h3>{p.title}</h3><p>{p.description}</p></div></article>)}</div></div></section>
+<section class="section alt"><div class="container"><span class="eyebrow">Process</span><h2>From concept to finished print.</h2><div class="process"><article class="process-step"><h3>01 Concept</h3><p>Send your idea, reference image or 3D file. We clarify the size, material, colour and use case.</p></article><article class="process-step"><h3>02 Prototype</h3><p>We prepare the model and print a clean, reliable version that suits your needs.</p></article><article class="process-step"><h3>03 Manufacturing</h3><p>Your item is finished, checked, packed and prepared for pickup or delivery.</p></article></div></div></section>
+<CTA />
+</main><Footer />
+</MainLayout>

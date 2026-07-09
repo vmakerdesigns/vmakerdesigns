@@ -1,0 +1,6 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+---
+<MainLayout title="Contact | VMakerDesigns"><Navbar /><main><section class="product-hero"><div class="container"><span class="eyebrow">Enquire</span><h1>Request a custom quote.</h1><p>Tell us what you want printed and we will get back to you with the next steps.</p></div></section><section class="section"><div class="container split"><div><h2>Send your idea through.</h2><p>Email: <a href="mailto:hello@vmakerdesigns.com.au">hello@vmakerdesigns.com.au</a></p><p>For best results, include size, colour, material preference and any STL files or reference images.</p></div><form class="form" action="mailto:hello@vmakerdesigns.com.au" method="post" enctype="text/plain"><input class="input" name="name" placeholder="Your name" required/><input class="input" name="email" type="email" placeholder="Your email" required/><select name="projectType"><option>Custom 3D print</option><option>Prototype</option><option>Replacement part</option><option>Gift/product order</option></select><textarea name="message" placeholder="Describe your idea"></textarea><button class="btn primary" type="submit">Open email enquiry</button></form></div></section></main><Footer /></MainLayout>

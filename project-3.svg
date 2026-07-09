@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850">
+<rect width="1200" height="850" fill="#f5f5f5"/>
+<g transform="translate(250 170)" fill="none" stroke="#111" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="90" width="560" height="380" rx="28"/>
+<path d="M150 170h400M150 260h300M150 350h220" opacity=".2"/>
+<path d="M220 560h260M350 470v90"/>
+<circle cx="620" cy="105" r="44" fill="#111"/>
+</g>
+<text x="600" y="760" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" fill="#111" font-weight="700">Miniatures</text>
+</svg>

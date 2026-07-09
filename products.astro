@@ -1,0 +1,8 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import CTA from '../components/CTA.astro';
+import { projects } from '../data/projects';
+---
+<MainLayout title="Products | VMakerDesigns"><Navbar /><main><section class="product-hero"><div class="container split"><div><span class="eyebrow">Products & projects</span><h1>Custom prints, gifts and functional parts.</h1><p>Browse example categories. Replace these placeholders with your real product photos when ready.</p></div><img class="hero-card" src="/images/products-hero.svg" alt="3D printed products" /></div></section><section class="section"><div class="container"><div class="gallery">{projects.map((p)=><article class="project"><img src={p.image} alt={p.title}/><div class="content"><div class="tag">{p.category}</div><h3>{p.title}</h3><p>{p.description}</p></div></article>)}</div></div></section><CTA /></main><Footer /></MainLayout>
